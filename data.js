@@ -286,5 +286,5 @@ window.SOURCES = [
   ["Law", "Croatian price transparency measures (CMS summary)", "https://cms.law/en/hrv/legal-updates/new-croatian-price-transparency-measures"],
   ["Brand", "Cedevita: about the brand", "https://www.cedevita.com/en/about-us"],
   ["Company", "Atlantic Grupa 2025 results", "https://eho.zse.hr/fileadmin/issuers/ATGR/FI-ATGR-0e83c508fcccc0405155885b16910957.pdf"],
-  ["Related", "Financial benchmark: Atlantic, Podravka, Kraš", "https://financial-benchmark.vercel.app"],
+  ["Related", "Financial benchmark: Atlantic, Podravka, Kraš", "https://financial-benchmark-chi.vercel.app"],
 ];
